@@ -1,0 +1,20 @@
+
+CUSTOMER SUPPORT KNOWLEDGE BASE
+
+1. PASSWORD RESET
+Customers can reset their password by opening the login page and selecting "Forgot Password". Enter the registered email address. A password reset link will be sent to the email. Open the link and create a new password. If the email is not received, check the spam folder.
+
+2. ORDER TRACKING
+Customers can track their orders by logging into their account and opening the My Orders section. Select the relevant order and click Track Order to view the latest shipping status. Tracking information may take up to 24 hours to update after dispatch.
+
+3. RETURN AND REFUND POLICY
+Customers can request a return for eligible products within 7 days of delivery. Products must be unused and in their original packaging. Once the returned product is received and inspected, the refund will be processed within 5 to 7 business days. Refunds are credited to the original payment method.
+
+4. PAYMENT SUPPORT
+Customers can pay using supported credit cards, debit cards, UPI, and online banking. If a payment is deducted but the order is not confirmed, customers should wait up to 24 hours. If the order is still not confirmed, contact customer support with the transaction reference.
+
+5. TAX INVOICE
+Customers can download their tax invoice from the My Orders section. Open the completed order and select Download Invoice. If the invoice is unavailable, contact customer support with the order ID.
+
+6. CUSTOMER SUPPORT
+For unresolved issues, customers should contact the customer support team and provide their registered email address, order ID, and a clear description of the problem.
